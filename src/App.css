@@ -1,0 +1,133 @@
+nav {
+  width: 84%;
+  height: 70px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav div img {
+  height: 58px;
+  width: 58px;
+  &:hover {
+    cursor: pointer;
+  }
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 2vw;
+  font-size: 1.2rem;
+}
+ul li a {
+  text-decoration: none;
+  color: #2e2e2e;
+  font-weight: 400;
+}
+nav button {
+  all: unset;
+  padding: 0.5rem 1rem;
+  background-color: #d01c28;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  transition: 0.5s;
+  &:hover {
+    background-color: #ffffff;
+    color: #d01c28;
+    border: 1px solid black;
+    cursor: pointer;
+  }
+}
+section {
+  width: 84%;
+  margin: 45px auto;
+  display: flex;
+}
+.hero-left {
+  width: 45%;
+}
+.hero-left h1 {
+  margin: 20px 0;
+  color: #000000;
+  font-size: 90px;
+  line-height: 80px;
+}
+.para {
+  margin: 30px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #5a5959;
+}
+.first-btns {
+  display: flex;
+  justify-content: flex-start;
+  gap: 40px;
+}
+.shop-btn {
+  background-color: #d01c28;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  height: 60px;
+  width: 140px;
+  font-size: 18px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.5s;
+  &:hover {
+    background-color: #ffffff;
+    color: #d01c28;
+    border: 1px solid black;
+    cursor: pointer;
+  }
+}
+.category-btn {
+  color: #5a5959;
+  border: 1px solid black;
+  outline: none;
+  height: 60px;
+  width: 140px;
+  font-size: 18px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.5s;
+  &:hover {
+    background-color: #000000;
+    color: #ffffff;
+    cursor: pointer;
+  }
+}
+.available {
+  margin: 20px 0;
+  color: #5a5959;
+}
+.btn-container {
+  display: flex;
+  gap: 25px;
+}
+.btn-container button {
+  height: 50px;
+  width: 50px;
+}
+.btn-container img {
+  height: 35px;
+  width: 35px;
+  transition: 0.5s;
+  &:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+  }
+}
+.hero-right {
+  width: 55%;
+}
+.hero-right div {
+  height: 100%;
+  width: 100%;
+}
+.hero-right div img {
+  width: 100%;
+  height: auto;
+}

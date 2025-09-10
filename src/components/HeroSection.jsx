@@ -16,13 +16,13 @@ const HeroSection = () => {
         </div>
         <p className="available">Also Available On</p>
         <div className="btn-container">
-          <button><img src="/src/assets/flip.png" alt="" /></button>
-          <button><img src="/src/assets/amazon.png" alt="" /></button>
+          <button><img src="/amazon.png" alt="" /></button>
+          <button><img src="/flip.png" alt="" /></button>
         </div>
       </div>
       <div className="hero-right">
         <div>
-            <img  src="/src/assets/shoes.png" alt="" />
+            <img  src="/shoes.png" alt="" />
         </div>
       </div>
     </section>

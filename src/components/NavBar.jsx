@@ -4,7 +4,7 @@ const NavBar = () => {
   return (
     <nav>
         <div className="logo">
-          <img src="/src/assets/logo.png" alt="Logo" />
+          <img src="/logo.png" alt="Logo" />
         </div>
         <ul>
           <li><a href="">MENU</a></li>
